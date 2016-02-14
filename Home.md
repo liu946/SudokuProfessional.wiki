@@ -1,6 +1,6 @@
 # 数独盒子
 
-作者：Micheal Castor （刘洋）
+作者：Michael Castor （刘洋）
 
 ## 项目地址
 [repo](https://github.com/liu946/SudokuProfessional)
