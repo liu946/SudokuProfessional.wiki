@@ -17,7 +17,7 @@
 
 ### 1. 界面
 正常打开看到如下界面，左边是游戏窗体（0-8行，0-8列），右侧功能按钮和日志记录。
-![image description](http://ww2.sinaimg.cn/large/6f55abb5jw1f1u13x4p01j21jm1c87dw.jpg)
+![image description](http://ww1.sinaimg.cn/large/6f55abb5jw1f1u1cgehk1j21jm1c8ahu.jpg)
 其中每个格子的小数字代表这个格子可能填入的数字。
 
 ### 2. 填入与取消
@@ -26,7 +26,7 @@
 #### 左击填好的格子撤销此格子的设置
 #### ！使用中键可以设置、撤销某个格子的备选。
 这个功能比较危险，可能会影响程序运行。如果你确定你的判断正确，该格子确实不能填入某数，而程序没发现，那么你可以手动修正。
-![image description](http://ww1.sinaimg.cn/large/6f55abb5jw1f1u13ulc46j219u19yqam.jpg)
+![image description](http://ww3.sinaimg.cn/large/6f55abb5jw1f1u1bvmzyuj219u19yn3t.jpg)
 
 ### 3. 辅助功能
 #### 在某行、列、3*3大格中只能在某小格填入一个数字时，这个数字会显示绿色。
@@ -34,7 +34,7 @@
 #### 在某格子只能填入一个数字，就算包含其的某行、列、3*3大格都有格子能填入此数字，也显示绿色。
 例如3-7格子的绿9.
 
-![image description](http://ww3.sinaimg.cn/large/6f55abb5jw1f1u13w7towj219x19uthe.jpg)
+![image description](http://ww2.sinaimg.cn/large/6f55abb5jw1f1u1bwmntcj219x19ugt7.jpg)
 
 ### 4. 功能按钮
 
@@ -48,11 +48,10 @@
 6. 载入之前文件保存的局面。可以用此功能载入题目。文章最后会放几个题目。
 7. 保存你操作的日志。
 
-![image description](http://ww4.sinaimg.cn/large/6f55abb5jw1f1u13tbvzpj205o150aaz.jpg)
+![image description](http://ww1.sinaimg.cn/large/6f55abb5jw1f1u1cf392tj205o150wfb.jpg)
 
 ## 一些题目
 
 [【百度云下载】](http://pan.baidu.com/s/1o6QIsl0)
 
 这里解压有3个题目。都是百度搜索“数独”小游戏第一个里面挑的。难度是那个游戏里的定位。hard的是完全可以自动填完的。两个veryHard需要人帮助一下。大家自己玩玩吧。有什么体会大家多交流。
-
